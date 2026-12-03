@@ -1,0 +1,65 @@
+{
+  "schedule_rows_supplied": 19245,
+  "duplicate_operational_rows_removed": 7,
+  "unique_schedule_flights": 19238,
+  "target_period_flights": 19231,
+  "context_flights": 7,
+  "mgt_resolved_flights": 19231,
+  "context_mgt_missing_flights": 7,
+  "lead_in_days_available": 0,
+  "lead_out_days_available": 1,
+  "mgt_fallback_rows": 0,
+  "aircraft_line_counts": {
+    "320": 5,
+    "32N": 8,
+    "32P": 3,
+    "32Q": 15
+  },
+  "approved_layover_stations": [
+    "CGO",
+    "CJU",
+    "NKG",
+    "OKA",
+    "WUH",
+    "XIY"
+  ],
+  "minimum_rest_hours": 22,
+  "maximum_layover_hours": 96,
+  "buffers": {
+    "duty_start_buffer_min": 60,
+    "fdp_end_buffer_min": 0,
+    "duty_end_buffer_min": 30
+  },
+  "pairing_counts": {
+    "SINGLE_DAY": 12468,
+    "MULTI_DAY": 1754,
+    "COMBINED": 1238
+  },
+  "pairing_variant_counts": {
+    "single_day": 12468,
+    "multi_day": 1754,
+    "combined_pre_layover": 1053,
+    "combined_post_layover": 185
+  },
+  "flight_coverage_counts": {
+    "COVERED": 19208,
+    "NO_GENERATED_CANDIDATE": 23,
+    "CONTEXT_ONLY_USED": 5,
+    "CONTEXT_ONLY_UNUSED": 2
+  },
+  "target_coverage_counts": {
+    "COVERED": 19208,
+    "NO_GENERATED_CANDIDATE": 23
+  },
+  "recursive_search_stats": {
+    "seed_duties": 34,
+    "expanded_states": 2657,
+    "completed_paths": 0,
+    "unique_retained_pairings": 0,
+    "max_duties": 4,
+    "max_expanded_states": 2000000,
+    "truncated": false
+  },
+  "total_pairing_candidates": 15460,
+  "pairing_leg_rows": 37588
+}

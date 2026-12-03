@@ -1,0 +1,125 @@
+{
+  "run_name": "crew_pairing_candidate_generation_320_family",
+  "scope_start": "2026-10-25",
+  "scope_end": "2027-03-27",
+  "search_context_start": "2026-10-25",
+  "search_context_end": "2027-03-28",
+  "configuration": {
+    "hub": "SIN",
+    "equipment_group": [
+      "320",
+      "32N",
+      "32P",
+      "32Q"
+    ],
+    "aircraft_line_limits": {
+      "320": 5,
+      "32N": 8,
+      "32P": 3,
+      "32Q": 15
+    },
+    "approved_layover_stations": [
+      "CGO",
+      "CJU",
+      "NKG",
+      "OKA",
+      "WUH",
+      "XIY"
+    ],
+    "minimum_rest_hours": 22,
+    "maximum_layover_hours": 96,
+    "buffers": {
+      "duty_start_buffer_min": 60,
+      "fdp_end_buffer_min": 0,
+      "duty_end_buffer_min": 30
+    },
+    "max_sectors_per_duty": 4,
+    "equipment_change_station": "SIN",
+    "equipment_change_minimum_minutes": 90,
+    "equipment_change_mgt_logic": "max(applicable MGT, 90 minutes)",
+    "max_recursive_duties": 4,
+    "max_recursive_states": 2000000,
+    "mgt_missing_terminal_only": true
+  },
+  "inputs_sha256": {
+    "schedule_kgp.xlsx": "32c77b0d8acb245b7b10061579b7e097c3a1f1bdaaf0c00be1023c7f7f9e09da",
+    "MGT.xlsx": "c98f095c6b9fd18e0a5c6750ed7501bbdda4c454f28e80c12860641f8ad93335",
+    "fdp_rules.csv": "18d37c251ab07629bf85e6eaee6483553d8eb68a61513b61efa5551f91b16160",
+    "cost_parameters.csv": "566e287369803f886269e34993ceb7d64e03258e5b2df6958219ae4ebc6e1178",
+    "layover_costs.xlsx": "5f35da9bcfd025aa49c8eb85617f8e44f7eba6ebe53616734b36c8ed9fc6b72b",
+    "low_kgp.csv": "7ade828b3ded4f03806692c98fe0174e4b616fa08e52fd82c5e79c2fe1720c3e"
+  },
+  "metrics": {
+    "schedule_rows_supplied": 19245,
+    "duplicate_operational_rows_removed": 7,
+    "unique_schedule_flights": 19238,
+    "target_period_flights": 19231,
+    "context_flights": 7,
+    "mgt_resolved_flights": 19231,
+    "context_mgt_missing_flights": 7,
+    "lead_in_days_available": 0,
+    "lead_out_days_available": 1,
+    "mgt_fallback_rows": 0,
+    "aircraft_line_counts": {
+      "320": 5,
+      "32N": 8,
+      "32P": 3,
+      "32Q": 15
+    },
+    "approved_layover_stations": [
+      "CGO",
+      "CJU",
+      "NKG",
+      "OKA",
+      "WUH",
+      "XIY"
+    ],
+    "minimum_rest_hours": 22,
+    "maximum_layover_hours": 96,
+    "buffers": {
+      "duty_start_buffer_min": 60,
+      "fdp_end_buffer_min": 0,
+      "duty_end_buffer_min": 30
+    },
+    "pairing_counts": {
+      "SINGLE_DAY": 12468,
+      "MULTI_DAY": 1754,
+      "COMBINED": 1238
+    },
+    "pairing_variant_counts": {
+      "single_day": 12468,
+      "multi_day": 1754,
+      "combined_pre_layover": 1053,
+      "combined_post_layover": 185
+    },
+    "flight_coverage_counts": {
+      "COVERED": 19208,
+      "NO_GENERATED_CANDIDATE": 23,
+      "CONTEXT_ONLY_USED": 5,
+      "CONTEXT_ONLY_UNUSED": 2
+    },
+    "target_coverage_counts": {
+      "COVERED": 19208,
+      "NO_GENERATED_CANDIDATE": 23
+    },
+    "recursive_search_stats": {
+      "seed_duties": 34,
+      "expanded_states": 2657,
+      "completed_paths": 0,
+      "unique_retained_pairings": 0,
+      "max_duties": 4,
+      "max_expanded_states": 2000000,
+      "truncated": false
+    },
+    "total_pairing_candidates": 15460,
+    "pairing_leg_rows": 37588
+  },
+  "limitations": [
+    "This is a crew pairing candidate library, not a selected or optimized roster.",
+    "Aircraft line IDs are mapped from low_kgp as the planned baseline for each flight; aircraft flow feasibility is a separate network/model and is not certified by a crew pairing candidate.",
+    "Seven unique schedule flights dated 2027-03-28 are outside MGT validity. They are included only as context; MGT-missing flights may appear only as terminal returns to SIN and cannot have onward connections.",
+    "The supplied schedule has no 4-5 day lead-in before 2026-10-25 and only one day of lead-out (2027-03-28); boundary coverage may remain incomplete.",
+    "Recursive multi-duty search is enabled up to the configured maximum duty count and has an explicit expanded-state cap; review recursive_search_stats for truncation.",
+    "Deadheading and crew qualification constraints are not represented in the supplied source rules/data."
+  ]
+}

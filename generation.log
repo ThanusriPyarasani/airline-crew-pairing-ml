@@ -1,0 +1,5 @@
+2026-11-02 05:56:12,215 | INFO | Source data and operating rules validated.
+2026-11-02 05:56:12,234 | INFO | Flight schedule and aircraft-line mapping prepared.
+2026-11-02 05:56:24,697 | INFO | Pairing candidate generation started.
+2026-11-02 05:58:11,844 | INFO | Pairing candidate generation completed in 107.1 seconds.
+2026-11-02 05:58:22,162 | INFO | Independent validation completed: pass.

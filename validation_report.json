@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "check_count": 15463,
+  "error_count": 0,
+  "pairings_checked": 15460,
+  "pairing_leg_rows_checked": 37588,
+  "flight_rows_checked": 19238,
+  "aircraft_line_counts": {
+    "320": 5,
+    "32N": 8,
+    "32P": 3,
+    "32Q": 15
+  },
+  "issue_file": "validation_issues.csv"
+}
